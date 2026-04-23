@@ -1,6 +1,6 @@
 # bintriage
 
-## 中文说明
+## 说明
 
 `bintriage` 是一个偏防御用途的开源二进制审计 CLI，面向授权评估、加固检查和教学演示。它不会生成利用链，也不尝试自动化攻击式挖洞。
 
@@ -79,7 +79,7 @@ Findings
 
 这是一个 triage 辅助工具，不是反编译器、反汇编器、模糊测试器、符号执行引擎，也不是利用框架。
 
-## English
+## Intruction
 
 `bintriage` is a defensive open-source CLI for binary auditing. It is meant for authorized assessment, hardening review, and teaching. It does not generate exploits or automate offensive vulnerability discovery.
 
